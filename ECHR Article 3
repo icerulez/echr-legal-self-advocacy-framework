@@ -1,0 +1,13 @@
+# ECHR Article 3 Case Verification Methodology
+
+This guide outlines a structured, non-personal workflow for reviewing negative asylum decisions against binding European Court of Human Rights (ECtHR) standards, including *M.I. v. Switzerland* (App. no. 56390/21, closed as a Leading Case on October 7, 2026), *J.K. and Others v. Sweden*, *B and C v. Switzerland*, *Paposhvili v. Belgium*, and *Savran v. Denmark*.
+
+## 1. Internal Contradiction Audit
+- Compare factual admissions made by first-instance and appellate authorities (e.g., accepted past harm, harassment, or medical vulnerability) against their final risk and return conclusions.
+- Flag inconsistencies between "able to cope/work" assessments and operational return warnings regarding self-harm or health deterioration.
+
+## 2. Objective Proof of Absent State Protection
+- Organize official court, prosecutor, and police records (such as systematic non-prosecution or lack-of-jurisdiction decisions) chronologically to counter abstract assumptions of domestic protection.
+
+## 3. Cross-Model Legal Verification
+- Run statutory citations and ECtHR case law references through at least two independent AI reasoning passes to eliminate hallucinations and verify exact paragraph and article accuracy before submitting briefs to domestic authorities, courts, or the ECtHR (Rule 39 / Rule 47).
